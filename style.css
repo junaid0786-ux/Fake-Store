@@ -1,0 +1,88 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+.hero-img {
+  max-height: 600px;
+  object-fit: contain;
+}
+
+.btn {
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.product-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  background: white;
+  border: 1px solid #f0f0f0;
+  border-radius: 15px;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
+  border-color: #e0e0e0;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+  padding: 25px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+.price-tag {
+  font-size: 1.25rem;
+  color: #0d6efd;
+  font-weight: 700;
+}
+
+.description-box {
+  max-height: 80px;
+  overflow-y: auto;
+  font-size: 0.85rem;
+  margin-bottom: 15px;
+  padding-right: 5px;
+}
+
+.description-box::-webkit-scrollbar {
+  width: 4px;
+}
+.description-box::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.description-box::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+.description-box::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
